@@ -136,6 +136,10 @@ body > header h2 {
 #header h1 {
   text-align: right; }
 
+/* Keep the subtitle gray instead of the browser's default link blue. */
+#header h2 a {
+  color: inherit; }
+
 #header h2 {
   position: absolute;
   top: 10px;
@@ -424,6 +428,12 @@ article p {
   line-height: 1.2;
   font-family: "Source Sans Pro";
   color: #454545; }
+
+article h3.category-name {
+  font-size: 30px; }
+
+article p.category-desc {
+  font-size: 18px; }
 
 article p.padded {
   margin: 10px 0 0 0; }
